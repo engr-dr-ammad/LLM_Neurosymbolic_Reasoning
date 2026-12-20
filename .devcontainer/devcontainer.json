@@ -1,0 +1,16 @@
+{
+  "name": "CircuitWitness",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "forwardPorts": [
+    8501
+  ],
+  "portsAttributes": {
+    "8501": {
+      "label": "CircuitWitness",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postCreateCommand": "python -m pip install -r requirements.txt -r ui-requirements.txt",
+  "waitFor": "postCreateCommand",
+  "postStartCommand": "nohup python -m streamlit run app.py --server.address=0.0.0.0 --server.port=8501 --server.headless=true --browser.gatherUsageStats=false >/tmp/circuitwitness.log 2>&1 </dev/null &"
+}
