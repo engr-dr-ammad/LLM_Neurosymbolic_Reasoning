@@ -1,0 +1,70 @@
+{
+  "revision": "f5b70c8c0bd75b5c0a3c2f687b1c15c293ec82b2e37e09b394e410162da053bd",
+  "query": {
+    "source": "req",
+    "sink": "ack",
+    "fixed": {
+      "mode": 1
+    }
+  },
+  "structural_path": true,
+  "cone": {
+    "inputs": [
+      "req",
+      "spare",
+      "mode",
+      "mask"
+    ],
+    "cells": [
+      {
+        "cell": "$design.v:8$xor$2",
+        "gate": "$xor",
+        "arguments": [
+          9,
+          5
+        ],
+        "result": 6,
+        "aliases": [
+          "ack"
+        ]
+      },
+      {
+        "cell": "$flatten\\u_ctrl.$design.v:2$ternary$1",
+        "gate": "$mux",
+        "arguments": [
+          3,
+          2,
+          4
+        ],
+        "result": 9,
+        "aliases": [
+          "u_ctrl.y",
+          "y"
+        ]
+      }
+    ]
+  },
+  "verdict": "yes",
+  "witness": [
+    {
+      "inputs": {
+        "req": 0,
+        "spare": 0,
+        "mode": 1,
+        "mask": 0
+      },
+      "output": 0
+    },
+    {
+      "inputs": {
+        "req": 1,
+        "spare": 0,
+        "mode": 1,
+        "mask": 0
+      },
+      "output": 1
+    }
+  ],
+  "question": "Can req change ack when mode=1?",
+  "actions": []
+}

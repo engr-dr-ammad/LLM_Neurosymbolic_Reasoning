@@ -1,0 +1,874 @@
+{
+  "vectors": 16,
+  "cases": 72,
+  "correct": {
+    "path": 50,
+    "solver": 72
+  },
+  "records": [
+    {
+      "query": {
+        "source": "req",
+        "sink": "ack",
+        "fixed": {
+          "spare": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "ack",
+        "fixed": {
+          "spare": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "ack",
+        "fixed": {
+          "mode": 0
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "ack",
+        "fixed": {
+          "mode": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "ack",
+        "fixed": {
+          "mask": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "ack",
+        "fixed": {
+          "mask": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "cancelled",
+        "fixed": {
+          "spare": 0
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "cancelled",
+        "fixed": {
+          "spare": 1
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "cancelled",
+        "fixed": {
+          "mode": 0
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "cancelled",
+        "fixed": {
+          "mode": 1
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "cancelled",
+        "fixed": {
+          "mask": 0
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "cancelled",
+        "fixed": {
+          "mask": 1
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "alternate",
+        "fixed": {
+          "spare": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "alternate",
+        "fixed": {
+          "spare": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "alternate",
+        "fixed": {
+          "mode": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "alternate",
+        "fixed": {
+          "mode": 1
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "alternate",
+        "fixed": {
+          "mask": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "req",
+        "sink": "alternate",
+        "fixed": {
+          "mask": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "ack",
+        "fixed": {
+          "req": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "ack",
+        "fixed": {
+          "req": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "ack",
+        "fixed": {
+          "mode": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "ack",
+        "fixed": {
+          "mode": 1
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "ack",
+        "fixed": {
+          "mask": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "ack",
+        "fixed": {
+          "mask": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "cancelled",
+        "fixed": {
+          "req": 0
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "cancelled",
+        "fixed": {
+          "req": 1
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "cancelled",
+        "fixed": {
+          "mode": 0
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "cancelled",
+        "fixed": {
+          "mode": 1
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "cancelled",
+        "fixed": {
+          "mask": 0
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "cancelled",
+        "fixed": {
+          "mask": 1
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "alternate",
+        "fixed": {
+          "req": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "alternate",
+        "fixed": {
+          "req": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "alternate",
+        "fixed": {
+          "mode": 0
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "alternate",
+        "fixed": {
+          "mode": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "alternate",
+        "fixed": {
+          "mask": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "spare",
+        "sink": "alternate",
+        "fixed": {
+          "mask": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "ack",
+        "fixed": {
+          "req": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "ack",
+        "fixed": {
+          "req": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "ack",
+        "fixed": {
+          "spare": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "ack",
+        "fixed": {
+          "spare": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "ack",
+        "fixed": {
+          "mask": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "ack",
+        "fixed": {
+          "mask": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "cancelled",
+        "fixed": {
+          "req": 0
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "cancelled",
+        "fixed": {
+          "req": 1
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "cancelled",
+        "fixed": {
+          "spare": 0
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "cancelled",
+        "fixed": {
+          "spare": 1
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "cancelled",
+        "fixed": {
+          "mask": 0
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "cancelled",
+        "fixed": {
+          "mask": 1
+        }
+      },
+      "expected": false,
+      "path": true,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "alternate",
+        "fixed": {
+          "req": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "alternate",
+        "fixed": {
+          "req": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "alternate",
+        "fixed": {
+          "spare": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "alternate",
+        "fixed": {
+          "spare": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "alternate",
+        "fixed": {
+          "mask": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mode",
+        "sink": "alternate",
+        "fixed": {
+          "mask": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "ack",
+        "fixed": {
+          "req": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "ack",
+        "fixed": {
+          "req": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "ack",
+        "fixed": {
+          "spare": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "ack",
+        "fixed": {
+          "spare": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "ack",
+        "fixed": {
+          "mode": 0
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "ack",
+        "fixed": {
+          "mode": 1
+        }
+      },
+      "expected": true,
+      "path": true,
+      "solver": true
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "cancelled",
+        "fixed": {
+          "req": 0
+        }
+      },
+      "expected": false,
+      "path": false,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "cancelled",
+        "fixed": {
+          "req": 1
+        }
+      },
+      "expected": false,
+      "path": false,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "cancelled",
+        "fixed": {
+          "spare": 0
+        }
+      },
+      "expected": false,
+      "path": false,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "cancelled",
+        "fixed": {
+          "spare": 1
+        }
+      },
+      "expected": false,
+      "path": false,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "cancelled",
+        "fixed": {
+          "mode": 0
+        }
+      },
+      "expected": false,
+      "path": false,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "cancelled",
+        "fixed": {
+          "mode": 1
+        }
+      },
+      "expected": false,
+      "path": false,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "alternate",
+        "fixed": {
+          "req": 0
+        }
+      },
+      "expected": false,
+      "path": false,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "alternate",
+        "fixed": {
+          "req": 1
+        }
+      },
+      "expected": false,
+      "path": false,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "alternate",
+        "fixed": {
+          "spare": 0
+        }
+      },
+      "expected": false,
+      "path": false,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "alternate",
+        "fixed": {
+          "spare": 1
+        }
+      },
+      "expected": false,
+      "path": false,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "alternate",
+        "fixed": {
+          "mode": 0
+        }
+      },
+      "expected": false,
+      "path": false,
+      "solver": false
+    },
+    {
+      "query": {
+        "source": "mask",
+        "sink": "alternate",
+        "fixed": {
+          "mode": 1
+        }
+      },
+      "expected": false,
+      "path": false,
+      "solver": false
+    }
+  ]
+}

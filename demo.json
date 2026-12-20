@@ -1,0 +1,285 @@
+{
+  "creator": "Yosys 0.72 (git sha1 fef57373c, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)",
+  "modules": {
+    "top": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "demo.v:4.1-10.10"
+      },
+      "ports": {
+        "req": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "spare": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "mode": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "mask": {
+          "direction": "input",
+          "bits": [ 5 ]
+        },
+        "ack": {
+          "direction": "output",
+          "bits": [ 6 ]
+        },
+        "cancelled": {
+          "direction": "output",
+          "bits": [ 7 ]
+        },
+        "alternate": {
+          "direction": "output",
+          "bits": [ 8 ]
+        }
+      },
+      "cells": {
+        "$demo.v:8$xor$2": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "demo.v:8.16-8.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9 ],
+            "B": [ 5 ],
+            "Y": [ 6 ]
+          }
+        },
+        "$demo.v:9$xor$3": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "demo.v:9.22-9.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9 ],
+            "B": [ 9 ],
+            "Y": [ 7 ]
+          }
+        },
+        "$flatten\\u_alt.$demo.v:2$ternary$1": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "demo.v:7.12-7.46|demo.v:2.14-2.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 2 ],
+            "B": [ 3 ],
+            "S": [ 4 ],
+            "Y": [ 8 ]
+          }
+        },
+        "$flatten\\u_ctrl.$demo.v:2$ternary$1": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "demo.v:6.12-6.39|demo.v:2.14-2.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 2 ],
+            "S": [ 4 ],
+            "Y": [ 9 ]
+          }
+        }
+      },
+      "netnames": {
+        "$demo.v:8$xor$2_Y": {
+          "hide_name": 1,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "demo.v:8.16-8.24"
+          }
+        },
+        "$demo.v:9$xor$3_Y": {
+          "hide_name": 1,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "demo.v:9.22-9.27"
+          }
+        },
+        "$flatten\\u_alt.$demo.v:2$ternary$1_Y": {
+          "hide_name": 1,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "demo.v:7.12-7.46|demo.v:2.14-2.32"
+          }
+        },
+        "$flatten\\u_ctrl.$demo.v:2$ternary$1_Y": {
+          "hide_name": 1,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "demo.v:6.12-6.39|demo.v:2.14-2.32"
+          }
+        },
+        "ack": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "demo.v:4.49-4.52"
+          }
+        },
+        "alternate": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "demo.v:4.65-4.74"
+          }
+        },
+        "cancelled": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "demo.v:4.54-4.63"
+          }
+        },
+        "mask": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "demo.v:4.36-4.40"
+          }
+        },
+        "mode": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "demo.v:4.30-4.34"
+          }
+        },
+        "req": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "demo.v:4.18-4.21"
+          }
+        },
+        "spare": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "demo.v:4.23-4.28"
+          }
+        },
+        "u_alt.mode": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "hdlname": "u_alt mode",
+            "src": "demo.v:7.12-7.46|demo.v:1.35-1.39"
+          }
+        },
+        "u_alt.req": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "hdlname": "u_alt req",
+            "src": "demo.v:7.12-7.46|demo.v:1.23-1.26"
+          }
+        },
+        "u_alt.spare": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "hdlname": "u_alt spare",
+            "src": "demo.v:7.12-7.46|demo.v:1.28-1.33"
+          }
+        },
+        "u_alt.y": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "hdlname": "u_alt y",
+            "src": "demo.v:7.12-7.46|demo.v:1.48-1.49"
+          }
+        },
+        "u_ctrl.mode": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "hdlname": "u_ctrl mode",
+            "src": "demo.v:6.12-6.39|demo.v:1.35-1.39"
+          }
+        },
+        "u_ctrl.req": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "hdlname": "u_ctrl req",
+            "src": "demo.v:6.12-6.39|demo.v:1.23-1.26"
+          }
+        },
+        "u_ctrl.spare": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "hdlname": "u_ctrl spare",
+            "src": "demo.v:6.12-6.39|demo.v:1.28-1.33"
+          }
+        },
+        "u_ctrl.y": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "hdlname": "u_ctrl y",
+            "src": "demo.v:6.12-6.39|demo.v:1.48-1.49"
+          }
+        },
+        "y": {
+          "hide_name": 0,
+          "bits": [ 9 ],
+          "attributes": {
+            "src": "demo.v:5.8-5.9"
+          }
+        }
+      }
+    }
+  }
+}

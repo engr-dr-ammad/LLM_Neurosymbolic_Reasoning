@@ -1,0 +1,19 @@
+name: CircuitWitness checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt -r ui-requirements.txt
+      - run: python -m unittest -v
+      - run: python benchmark.py > current.json && diff results.json current.json
+      - run: python witness.py --design demo.v --replay example.json
